@@ -1,0 +1,4 @@
+Screens the macro could not recognise, most blocking first.
+A high count is where the time is going.
+
+    1 x  com.zte.recommend - nothing readable
