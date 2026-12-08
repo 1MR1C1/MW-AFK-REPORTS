@@ -1,0 +1,9 @@
+12-08 23:12:29  
+12-08 23:12:29  === 已开始挂机 ===
+12-08 23:12:29  app 4.9  (build 41)
+12-08 23:12:29  game 0.111.1.120516600
+12-08 23:12:29  calibrated for 2400x1080, 45 rules
+12-08 23:12:29  install e6ba2f13
+12-08 23:12:29  phone nubia NX769J (NX769J), Android 16 api 36, build RedMagicOS11.0.8MR6
+12-08 23:12:29  screen 1116x2480, 480dpi, 120Hz
+12-08 23:12:29  screen modes available: 1116x2480@60, 1116x2480@120, 1116x2480@90
